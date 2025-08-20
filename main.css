@@ -1,0 +1,66 @@
+body {
+  font: 1.2em / 1.5 sans-serif;
+  margin: 0;
+}
+
+#one {
+  display: flex;
+  gap: 0.5em;
+  margin: 0;
+
+  
+}
+#one-left {
+  background-color: skyblue;
+  height: 30vh;
+  width: 30%;
+}
+#one-right {
+  background-color: skyblue;
+  height: 30vh;
+  width: 30%;
+  height: 30vh;
+}
+
+#two{
+    display: flex;
+    gap: 0.5em;
+    margin: 0;
+}
+
+#two-left {
+ background-color: skyblue;
+ height: 30vh;
+ width: 30%;
+}
+
+#two-right {
+ background-color: skyblue;
+ height: 30vh;
+ width: 30%;
+}
+
+#three{
+    display: flex;
+    gap: 0.5em;
+    margin: 0;
+}
+
+#three-left {
+    background-color: skyblue;
+    height:40vh;
+    width: 61%;
+}
+
+.grid > * {
+  border-radius: 0.5em;
+  color: white;
+  padding: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-gap: 1em;
+  margin: 2em;
+}
