@@ -11,15 +11,15 @@ body {
   
 }
 #one-left {
-  background-color: skyblue;
-  height: 30vh;
+  background-color: pink;
+  height: 35vh;
   width: 30%;
 }
 #one-right {
-  background-color: skyblue;
-  height: 30vh;
+  background-color: pink;
+  height: 35vh;
   width: 30%;
-  height: 30vh;
+  
 }
 
 #two{
@@ -29,14 +29,14 @@ body {
 }
 
 #two-left {
- background-color: skyblue;
- height: 30vh;
+ background-color: pink;
+ height: 35vh;
  width: 30%;
 }
 
 #two-right {
- background-color: skyblue;
- height: 30vh;
+ background-color: pink;
+ height: 35vh;
  width: 30%;
 }
 
@@ -47,7 +47,7 @@ body {
 }
 
 #three-left {
-    background-color: skyblue;
+    background-color: pink;
     height:40vh;
     width: 61%;
 }
